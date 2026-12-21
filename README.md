@@ -28,7 +28,7 @@ I'm Xander, a senior Computer Science student with hands-on experience building 
 | Ratio | Flask, Claude API, Fernet encryption | [Live](https://my-week4-project.onrender.com/) | Deployed |
 | Calendar Assistant | JavaScript, Manifest V3, Tailwind | In progress | Active development |
 | Estudio Abroad | Flask, Python, Render | [Live](https://cursor-spanishstudy-xander.onrender.com/) | Deployed |
-| 2 The Xtreme Detailing | HTML/CSS/JavaScript, Cloudflare Pages | [placeholder] | Live business site |
+| 2 The Xtreme Detailing | HTML/CSS/JavaScript, Cloudflare Pages | [Live](https://secondsinc.org/) | Live business site |
 | Marx Values | Political education quiz | [marxvalues.org](https://marxvalues.org/) | Live |
 | Pitwall | F1 strategy evaluator, Monte Carlo simulation | [Repository](https://github.com/xandermckie/pitwall_v2) | Archived |
 | NBA Manager Game | NBA API + Customizable Teams | [Repository](https://github.com/xandermckie/cursor-nba-manager-game-harrison) | Shipped |

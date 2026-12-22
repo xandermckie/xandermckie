@@ -23,7 +23,7 @@ I'm Xander, a senior Computer Science student with hands-on experience building 
 | Project | Tech Stack | Link | Status |
 |---------|-----------|------|--------|
 | Shared Expense Management Tool (Capstone, Commerce Bank) | React, FastAPI, PostgreSQL, LLM receipt extraction | [Repository](https://github.com/Colton-Hanson/LCMX-Inc.) | Shipped |
-| CS 461 Genetic Algorithm Scheduler | Genetic algorithm, GUI | [Repository](https://github.com/xandermckie/ga461) | Shipped |
+| CS 461 Genetic Algorithm Scheduler | Genetic algorithm, GUI | [Repository](https://github.com/xandermckie/GeneticAlgorithmProject) | Shipped |
 | CS 461 Grid Path Search | BFS/DFS, live map and search tree visualizer | [Repository](https://github.com/xandermckie/searchproject) | Shipped |
 | Ratio | Flask, Claude API, Fernet encryption | [Live](https://my-week4-project.onrender.com/) | Deployed |
 | Calendar Assistant | JavaScript, Manifest V3, Tailwind | In progress | Active development |

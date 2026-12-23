@@ -32,7 +32,7 @@ I'm Xander, a senior Computer Science student with hands-on experience building 
 | Marx Values | Political education quiz | [marxvalues.org](https://marxvalues.org/) | Live |
 | Pitwall | F1 strategy evaluator, Monte Carlo simulation | [Repository](https://github.com/xandermckie/pitwall_v2) | Archived |
 | NBA Manager Game | NBA API + Customizable Teams | [Repository](https://github.com/xandermckie/cursor-nba-manager-game-harrison) | Shipped |
-| PyTyping & RustEase | Typing Based Learning Game for Python & Rust | In progress | Active Development |
+| PyTyping | Typing Based Learning Game for Python | [Repository](https://github.com/xandermckie/PyTyping) | Shipped |
 
 ## Skills & Learning
 
